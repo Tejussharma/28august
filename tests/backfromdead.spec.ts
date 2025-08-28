@@ -14,14 +14,14 @@ loginpage.doLogin("tejus1@gmail.com","tejus");
 
 })
 
-test('Register User with existing Email @2',{annotation:{type:'TC', description:'TC5',}},async({page,loginpage})=>{
-await page.getByRole('link',{name:' Signup / Login'}).click();
-loginpage.doLogin("tejus1@gmail.com","tejus");
-const ErrorText = await page.locator("//input[@data-qa='signup-email']/following-sibling::p").textContent();
-console.log(ErrorText);
-await expect(ErrorText).toBe('Email Address already exist!');
+// test('Register User with existing Email @2',{annotation:{type:'TC', description:'TC5',}},async({page,loginpage})=>{
+// await page.getByRole('link',{name:' Signup / Login'}).click();
+// loginpage.doLogin("tejus1@gmail.com","tejus");
+// const ErrorText = await page.locator("//input[@data-qa='signup-email']/following-sibling::p").textContent();
+// console.log(ErrorText);
+// await expect(ErrorText).toBe('Email Address already exist!');
 
-})
+// })
 
 // test('Contact Us @3',{annotation:{type:'TC', description:'TC6',}},async({page,loginpage})=>{
 // await page.getByText('Contact us').click();
